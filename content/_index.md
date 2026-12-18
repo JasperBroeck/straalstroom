@@ -8,7 +8,7 @@ cascade:
 {{% kolommen %}}
 
 {{% kolom %}}
-![Foto van mij](/images/logo-navbar.png)
+![Foto van mij](/assets/paul-coelho-e1537042003771.jpg)
 {{% /kolom %}}
 
 {{% kolom %}}
