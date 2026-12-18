@@ -8,7 +8,7 @@ cascade:
 {{% kolommen %}}
 
 {{% kolom %}}
-![Foto van mij](/images/over-mij.jpg)
+![Foto van mij](/images/logo-navbar.png)
 {{% /kolom %}}
 
 {{% kolom %}}
