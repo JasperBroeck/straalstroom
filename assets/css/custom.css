@@ -80,3 +80,16 @@ html:not(.dark) .nav-container-blur { background-color: rgba(251, 248, 243, .85)
   padding-inline: 1.5rem;
   font-weight: 600;
 }
+
+.ss-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin: 2rem 0;
+}
+.ss-col > :first-child { margin-top: 0; }
+.ss-col img { width: 100%; height: auto; border-radius: 1.25rem; }
+@media (max-width: 768px) {
+  .ss-cols { grid-template-columns: 1fr; gap: 1.5rem; }
+}
