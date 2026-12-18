@@ -12,9 +12,14 @@ cascade:
 {{% /kolom %}}
 
 {{% kolom %}}
-## Hallo, ik ben ...
+# Welkom bij praktijk Straalstroom!
 
-Hier komt je tekst. Je kunt gewoon **markdown** gebruiken, ook lijstjes en links.
+Hoe krijg je zelf vat op je stress?
+Wat heb jij nodig om weer bruisend door het leven te gaan?
+Welke ballast mag je overboord gooien?
+Hoe doe je dat?
+Ontdek het stap voor stap!
+Ik begeleid je graag!
 {{% /kolom %}}
 
 {{% /kolommen %}}
