@@ -1,6 +1,8 @@
 # Hugo configuration file
 title: Straalstroom
 
+languageCode: nl-BE
+defaultContentLanguage: nl
 # import hextra as module
 module:
   imports:
@@ -43,17 +45,23 @@ menu:
         icon: x-twitter
 
 params:
-  navbar:
-    displayTitle: true
-    displayLogo: false
-
-  footer:
-    displayCopyright: false
-    displayPoweredBy: true
-
   editURL:
     enable: false
     base: "https://github.com/imfing/hextra-starter-template/edit/main/content"
-
   page:
     width: wide
+  description: Psychologische begeleiding in een warme, rustige omgeving.
+  navbar:
+    displayTitle: false
+    displayLogo: true
+    logo:
+      path: images/logo-navbar.png
+      dark: images/logo-navbar-white.png
+      width: 180
+      height: 48
+  theme:
+    default: light
+    displayToggle: true
+  footer:
+    displayCopyright: false
+    displayPoweredBy: false
