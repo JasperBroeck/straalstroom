@@ -1,0 +1,82 @@
+/* --- Fonts (self-hosted) --- */
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("/fonts/hanken-grotesk-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("/fonts/fraunces-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* --- Brand tokens --- */
+:root {
+  --brand-petrol: #194F63;
+  --brand-gold:   #F7B84B;
+  --paper:        #FBF8F3;
+  --sand:         #F3EDE3;
+  --mist:         #E6EFF1;
+  --ink:          #1D2B30;
+
+  /* Hextra's primary colour (petrol ≈ hue 196°) */
+  --primary-hue: 196deg;
+  --primary-saturation: 60%;
+  --primary-lightness: 30%;
+}
+.dark {
+  --primary-hue: 196deg;
+  --primary-saturation: 45%;
+  --primary-lightness: 62%;
+}
+
+/* --- Base --- */
+html:not(.dark) body {
+  background: var(--paper);
+  color: var(--ink);
+}
+body {
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+h1, h2, h3, h4 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+html:not(.dark) h1,
+html:not(.dark) h2,
+html:not(.dark) h3 { color: var(--brand-petrol); }
+
+/* Reading comfort */
+.content p, .content li { max-width: 68ch; }
+
+/* Links: petrol with a gold underline */
+html:not(.dark) .content a:not(.hextra-button) {
+  color: var(--brand-petrol);
+  text-decoration: underline;
+  text-decoration-color: var(--brand-gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+/* Soft shapes */
+.hextra-feature-card,
+.content img,
+.hextra-cards a {
+  border-radius: 1.25rem;
+}
+
+/* Navbar on paper background */
+html:not(.dark) .nav-container,
+html:not(.dark) .nav-container-blur { background-color: rgba(251, 248, 243, .85); }
+
+/* Buttons: petrol, gold on hover */
+.hextra-button, a.hextra-button {
+  border-radius: 999px;
+  padding-inline: 1.5rem;
+  font-weight: 600;
+}
