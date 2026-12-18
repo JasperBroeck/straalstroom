@@ -1,61 +1,30 @@
 ---
 title: Straalstroom — Stroom, straal, vlieg!
-layout: hextra-home
 ---
 
-<div class="hx-mt-6 hx-mb-6">
-{{< hextra/hero-headline >}}
-  Welkom bij praktijk<br class="sm:hx-block hx-hidden" /> Straalstroom
-{{< /hextra/hero-headline >}}
-</div>
+# Welkom bij praktijk Straalstroom
 
-<div class="hx-mb-12">
-{{< hextra/hero-subtitle >}}
-  Stroom, straal, vlieg! <br class="sm:hx-block hx-hidden" />
-  Stap voor stap naar meer veerkracht, rust en jezelf kunnen zijn.
-{{< /hextra/hero-subtitle >}}
-</div>
-
-<div class="hx-mb-12 hx-flex hx-flex-wrap hx-gap-4">
-{{< hextra/hero-button text="Maak een afspraak" link="/contact" >}}
-{{< hextra/hero-button text="Ontdek het aanbod" link="/begeleiding" >}}
-</div>
-
-<div class="hx-mt-8 hx-mb-12 hx-max-w-2xl">
+**Stroom, straal, vlieg!** Stap voor stap naar meer veerkracht, rust en jezelf kunnen zijn.
 
 > “Maybe the journey isn’t so much about becoming anything. Maybe it’s about un-becoming everything that isn’t really you, so you can be who you were meant to be in the first place.”  
 > — *Paul Coelho*
 
-</div>
+## Waarmee kan ik je helpen?
 
-{{< hextra/feature-grid cols="2" >}}
+* Hoe krijg je zelf vat op je stress?
+* Wat heb jij nodig om weer bruisend door het leven te gaan?
+* Welke ballast mag je overboord gooien?
+* Hoe doe je dat?
 
-  {{< hextra/feature-card
-    title="Grip op stress"
-    subtitle="Hoe krijg je zelf vat op je stress en welke ballast mag je overboord gooien? Groei in veerkracht."
-    link="/grip-op-stress"
-    icon="sun"
-  >}}
+Ontdek het stap voor stap. Ik begeleid je graag!
 
-  {{< hextra/feature-card
-    title="Begeleiding & Coaching"
-    subtitle="Ontdek stap voor stap wat jij nodig hebt om weer bruisend door het leven te gaan. Ik begeleid je graag."
-    link="/begeleiding"
-    icon="heart"
-  >}}
+{{< hextra/hero-button text="Maak een afspraak" link="/contact" >}}
 
-  {{< hextra/feature-card
-    title="Pianoles"
-    subtitle="Ontdek je creativiteit en vind ontspanning in muziek op jouw eigen tempo."
-    link="/pianoles"
-    icon="music-note"
-  >}}
+## Ontdek het aanbod
 
-  {{< hextra/feature-card
-    title="Praktisch & Verwachtingen"
-    subtitle="Lees meer over de werkwijze, tarieven en wat je van een sessie bij Straalstroom kunt verwachten."
-    link="/praktisch"
-    icon="information-circle"
-  >}}
-
-{{< /hextra/feature-grid >}}
+{{< cards >}}
+  {{< card link="/grip-op-stress" title="Grip op stress" subtitle="Groei in veerkracht en vind opnieuw balans." icon="sun" >}}
+  {{< card link="/begeleiding" title="Begeleiding & Coaching" subtitle="Persoonlijke begeleiding op jouw tempo." icon="heart" >}}
+  {{< card link="/pianoles" title="Pianoles" subtitle="Ontspanning en creativiteit via muziek." icon="music-note" >}}
+  {{< card link="/praktisch" title="Praktisch & Verwachtingen" subtitle="Werkwijze, tarieven en wat je mag verwachten." icon="information-circle" >}}
+{{< /cards >}}
